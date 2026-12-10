@@ -1,0 +1,4 @@
+*.zip
+.DS_Store
+*.pdf
+*.sqbproscale_test.db
